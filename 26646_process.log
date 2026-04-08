@@ -1,0 +1,17 @@
+[2026-04-08] [INFO] 开始处理项目 local-rag-mcp
+[2026-04-08] [INFO] 步骤1：获取项目 - Fork并克隆成功
+github_url: https://github.com/TheWinci/local-rag-mcp
+fork_github_url: https://github.com/iflow-mcp/thewinci-local-rag-mcp
+name: thewinci-local-rag-mcp[2026-04-08] [INFO] 步骤2：阅读代码
+- 项目类型：MCP服务端项目（使用@modelcontextprotocol/sdk）
+- 支持协议：stdio
+- 编程语言：TypeScript/Node.js
+- 项目状态：活跃，非过期项目
+- 合规性检查：通过（无非法内容、恶意代码）
+- 非SKILL项目：主要功能是MCP服务器，SKILL文件夹为辅助功能
+[2026-04-08] [INFO] 步骤3：本地测试
+- 修改package.json：包名改为@iflow-mcp/thewinci-local-rag-mcp，bin key改为iflow-mcp-thewinci-local-rag-mcp
+- 安装bun运行时和构建工具
+- 使用bun安装依赖成功
+- 本地测试成功：获取到21个工具
+- 测试命令：bun run /app/auto-mcp-upload/data/26646/src/main.ts serve

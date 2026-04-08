@@ -1,5 +1,5 @@
 {
-  "name": "mimirs",
+  "name": "@iflow-mcp/thewinci-local-rag-mcp",
   "version": "1.0.0",
   "description": "Persistent project memory for AI coding agents — semantic search, AST-aware chunking, dependency graphs, and conversation history",
   "type": "module",
@@ -21,7 +21,7 @@
     "bun"
   ],
   "bin": {
-    "mimirs": "src/main.ts"
+    "iflow-mcp-thewinci-local-rag-mcp": "src/main.ts"
   },
   "files": [
     "src/",
